@@ -31,6 +31,29 @@ título que se muestra en la lista es la **primera línea** del archivo.
 - El nombre del archivo no necesita coincidir con el título, pero conviene
   que sea parecido y sin espacios ni tildes (ej: `un-lugar-en-el-mundo.txt`).
 
+## Tempo (opcional)
+
+Debajo del artista se puede poner el tempo de la canción. Estas líneas no se
+muestran en pantalla:
+
+```
+BPM: 112
+Pulsos por compás: 3
+Compases por verso: 4
+```
+
+- **BPM**: el tempo con el que arranca. Los botones − y + lo cambian solo
+  mientras la canción está abierta.
+- **Pulsos por compás**: si falta, es 4.
+- **Compases por verso**: cuánto dura cada verso. Si no duran todos lo mismo,
+  se pone un número por verso, en orden: `4 4 7 4`. Si faltan números, los
+  versos que quedan usan el último. Si falta la línea, son 2.
+
+Un verso es una línea de acordes con la letra de abajo (o una tablatura, o una
+línea de letra sola). Lo que está antes del primer acorde no cuenta.
+
+Sin la línea `BPM`, la canción pasa a velocidad fija y arranca en 3.
+
 ## Diagramas de acordes
 
 En el visor, cada acorde (no toda la línea, cada palabra tipo `Em`, `F#m`,

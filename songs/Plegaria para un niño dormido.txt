@@ -1,5 +1,8 @@
 Plegaria para un niño dormido
 Luis Alberto Spinetta
+BPM: 112
+Pulsos por compás: 3
+Compases por verso: 4 4 7 4 4 4 7 4 4 4 3 7 4 7 4 4 4 4 3 7
  
  Em  Em/G   Cmaj7         B7        
 Plegaria para un niño dormido
